@@ -4,15 +4,17 @@ import {
     Route,
     Routes,
 } from 'react-router-dom';
-import AppLayout from '@/components/AppLayout';
-import { AppProvider } from '@/context/AppContext';
-import CardTemplate from '@/pages/card-template';
-import Collection from '@/pages/collection';
 import CreateCardPage from '@/pages/create-card';
-import Dashboard from '@/pages/dashboard';
-import Member from '@/pages/member';
-import Setting from '@/pages/setting';
-import Transaction from '@/pages/transaction';
+import { AppProvider } from '@/context/AppContext';
+// import AppLayout from '@/components/AppLayout';
+
+// import CardTemplate from '@/pages/card-template';
+// import Collection from '@/pages/collection';
+
+// import Dashboard from '@/pages/dashboard';
+// import Member from '@/pages/member';
+// import Setting from '@/pages/setting';
+// import Transaction from '@/pages/transaction';
 
 export default function App() {
     return (
