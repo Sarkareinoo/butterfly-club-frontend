@@ -19,7 +19,7 @@ export default function App() {
         <AppProvider>
             <BrowserRouter>
                 <Routes>
-                    <Route element={<AppLayout />}>
+                    {/* <Route element={<AppLayout />}>
                         <Route index element={<Dashboard />} />
                         <Route path="dashboard" element={<Dashboard />} />
                         <Route path="member" element={<Member />} />
@@ -28,7 +28,12 @@ export default function App() {
                         <Route path="transaction" element={<Transaction />} />
                         <Route path="card-template" element={<CardTemplate />} />
                         <Route path="setting" element={<Setting />} />
-                    </Route>
+                    </Route> */}
+                    <Route index element={<CreateCardPage />} />
+                    <Route
+                        path="create-card"
+                        element={<CreateCardPage />}
+                    />
                     <Route path="*" element={<Navigate to="/" replace />} />
                 </Routes>
             </BrowserRouter>

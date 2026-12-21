@@ -91,7 +91,7 @@ export default function CreateCardPage() {
         <>
             <div className="p-5 md:p-8">
                 <PageTitle
-                    title="Create Card"
+                    title="DreamLand"
                     sub="Fill in the details; the card updates as you type."
                 />
                 <div className="grid gap-6 xl:grid-cols-[380px_1fr]">
